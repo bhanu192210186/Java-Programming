@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class Pattern {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int c=0;
+        for(int i=1;i<=n;i++)
+        {
+            for(int j=1;j<=i;j++)
+            {
+                if(i==1 && i==n)
+                {
+                    int a=1;
+                    while(a<=n)
+                    {
+                        System.out.print("* ");
+                        a++;
+                    }
+                }
+                else if(j==1 || j==n){
+                    System.out.print("*");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
